@@ -1,0 +1,14 @@
+container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div{
+    font-family: Calibri;
+    text-align: center;
+}
+
+h1, h3{
+    font-weight: bold;
+}
